@@ -123,3 +123,4 @@ Do not assume that a code website is official merely because it looks government
 - [Massachusetts](Massachusetts/README.md) — initial official-source map, agency directory, courts, session-law history, administrative law, and statutory subject map.
 - [Michigan](Michigan/README.md) — initial official-source map, agency directory, courts, session-law history, administrative law, and statutory subject map.
 - [Minnesota](Minnesota/README.md) — initial official-source map, agency directory, courts, session-law history, administrative law, and statutory subject map.
+- [Mississippi](Mississippi/README.md) — initial official-source map, agency directory, courts, session-law history, administrative law, and statutory subject map.
