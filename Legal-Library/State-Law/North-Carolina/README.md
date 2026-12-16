@@ -8,13 +8,13 @@
 - General Statutes and chapter index: https://www.ncleg.gov/Laws/GeneralStatutes
 - General Statutes table of contents: https://www.ncleg.gov/Laws/GeneralStatutesTOC
 - North Carolina Constitution: https://www.ncleg.gov/Laws/Constitution
-- Session laws / enacted legislation: https://www.ncleg.gov/EnactedLegislation/
+- Session laws / enacted legislation (archive 1777–present): https://www.ncleg.gov/Laws/SessionLaws
 - NC Legislative Library research portal: https://sites.ncleg.gov/library/research-nc/
-- Administrative Code and rulemaking resources: https://www.oah.nc.gov/
+- Administrative Code: https://www.oah.nc.gov/rules-division/north-carolina-administrative-code
 - North Carolina Register: https://www.oah.nc.gov/rules-division/north-carolina-register
 - NC Judicial Branch: https://www.nccourts.gov/
-- Supreme Court and Court of Appeals opinions: https://www.nccourts.gov/documents/appellate-courts
-- Court rules: https://www.nccourts.gov/courts/supreme-court/court-rules
+- Supreme Court and Court of Appeals opinions: https://www.nccourts.gov/documents/appellate-court-opinions
+- Court rules: https://www.nccourts.gov/documents/rules
 - Attorney General opinions and legal resources: https://ncdoj.gov/
 - Public records and records management: https://www.sosnc.gov/
 
