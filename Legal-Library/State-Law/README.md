@@ -129,3 +129,4 @@ Do not assume that a code website is official merely because it looks government
 - [Nebraska](Nebraska/README.md) — initial official-source map, agency directory, courts, session-law history, administrative law, and statutory subject map.
 - [Nevada](Nevada/README.md) — initial official-source map, agency directory, courts, session-law history, administrative law, and statutory subject map.
 - [New Hampshire](New-Hampshire/README.md) — initial official-source map, agency directory, courts, session-law history, administrative law, and statutory subject map.
+- [New Jersey](New-Jersey/README.md) — initial official-source map, agency directory, courts, session-law history, administrative law, and statutory subject map.
