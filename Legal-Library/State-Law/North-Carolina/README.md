@@ -18,8 +18,10 @@
 - Attorney General opinions and legal resources: https://ncdoj.gov/
 - Public records and records management: https://www.sosnc.gov/
 
-## Accuracy and official-status warning
-The NC General Assembly's online General Statutes are a free public research service, but the site itself warns that its online files are not the official version and may contain errors or omissions. For formal verification, consult the official annotated print edition and current supplements, or other authoritative legal sources. The NC Legislative Library explains the distinction between official annotated print and the free online text. Never label the online HTML/PDF text as the official codification.
+## Accuracy, version, and official-status warning
+The General Assembly's online General Statutes page expressly labels the web text **Not Official** and warns that errors or omissions may occur. Its current page states that the consolidated text includes changes through **Session Law 2026-40**. The separate Session Laws archive lists later 2026 enactments, including Session Law 2026-65. Therefore, a researcher must check post-codification session laws for amendments not yet incorporated into the online statute text. The General Assembly's page also links to law modifications not yet reflected in the statutes.
+
+The Legislative Library explains that the official annotated print edition is published by LexisNexis under legislative supervision; the free online General Assembly text is not the official version and is unannotated. For a certified copy of a statute, the General Assembly FAQ directs requesters to the Legislative Drafting Division; for a certified session law or ratified bill, it directs requesters to the Secretary of State's Office. Do not describe online HTML/PDF files as certified or official text. Sources: https://www.ncleg.gov/Laws/GeneralStatutes ; https://sites.ncleg.gov/library/faq/ ; https://libraryofnc.libguides.com/LegPubs/Statutes.
 
 ## State constitution and government
 Collect constitution text and amendments; legislative organization and session records; executive orders; state agency enabling statutes; state budget laws; public records; open meetings; ethics; procurement; state/local government; elections; public finance.
