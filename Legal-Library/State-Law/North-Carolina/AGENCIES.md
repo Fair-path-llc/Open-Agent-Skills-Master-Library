@@ -1,6 +1,6 @@
 # North Carolina Agencies & Institutional Law Directory
 
-This is a curated discovery directory. Each agency's material must be classified as statute, regulation, adjudicatory order, formal guidance, policy, form, or contract. Agency guidance is not automatically a binding rule.
+This is a curated discovery directory. Use the State of North Carolina's A–Z organization directory (https://www.nc.gov/your-government/state-organizations) as the authoritative discovery starting point and recheck current department placement, names, and contact links. The executive branch page distinguishes popularly elected Council of State officials, cabinet departments, independent executive agencies, and occupational licensing boards. Organizational placement changes; do not infer legal authority from directory placement. Each agency's material must be classified as statute, regulation, adjudicatory order, formal guidance, policy, form, or contract. Agency guidance is not automatically a binding rule.
 
 | Institution / regulator | Main legal subjects | Official starting point |
 |---|---|---|
