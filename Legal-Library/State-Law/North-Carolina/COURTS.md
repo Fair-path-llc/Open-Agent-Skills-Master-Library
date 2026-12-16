@@ -4,10 +4,12 @@
 - NC Judicial Branch: https://www.nccourts.gov/
 - Supreme Court: https://www.nccourts.gov/courts/supreme-court
 - Court of Appeals: https://www.nccourts.gov/courts/court-of-appeals
-- Appellate opinions and documents: https://www.nccourts.gov/documents/appellate-courts
-- Court rules: https://www.nccourts.gov/courts/supreme-court/court-rules
+- Appellate Court Opinions (searchable slip opinions and PDF volumes): https://www.nccourts.gov/documents/appellate-court-opinions
+- Court rules and orders: https://www.nccourts.gov/documents/rules
 - Trial court information and forms: https://www.nccourts.gov/documents/forms
-- NC Legislative Library court research portal: https://sites.ncleg.gov/library/courts-and-legal-opinions-nc/
+- NC Legislative Library court research portal: https://sites.ncleg.gov/library/research-nc/
+
+The Judicial Branch opinion database identifies published and unpublished opinions separately. Record that designation, the docket number, filing date, and subsequent history; do not treat an unpublished opinion as having the same precedential status as a published opinion.
 
 ## Collect
 - Supreme Court and Court of Appeals opinions, with publication and precedential status.
