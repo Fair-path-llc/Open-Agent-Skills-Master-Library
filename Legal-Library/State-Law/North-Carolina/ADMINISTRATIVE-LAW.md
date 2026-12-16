@@ -2,10 +2,12 @@
 
 ## Official starting points
 - Office of Administrative Hearings: https://www.oah.nc.gov/
-- North Carolina Administrative Code: https://www.oah.nc.gov/rules-division/north-carolina-administrative-code
+- North Carolina Administrative Code (NCAC): https://www.oah.nc.gov/rules-division/north-carolina-administrative-code
 - North Carolina Register: https://www.oah.nc.gov/rules-division/north-carolina-register
-- Administrative hearings and contested cases: https://www.oah.nc.gov/
-- General Statutes Chapter 150B (Administrative Procedure Act): https://www.ncleg.gov/Laws/GeneralStatutes
+- Administrative hearings and contested cases: https://www.oah.nc.gov/hearings-division
+- General Statutes Chapter 150B (Administrative Procedure Act): https://www.ncleg.gov/Laws/GeneralStatutes/Chapter150B
+
+The Office of Administrative Hearings states that the North Carolina Register is published twice monthly. It contains proposed rule notices, public-hearing notices, executive orders, and other notices required by or affecting Chapter 150B. Register archives include digitized early volumes; record the volume, issue, page, and publication date for each notice. See https://www.oah.nc.gov/rules-division/north-carolina-register.
 
 ## Materials to capture
 - Current Administrative Code titles, chapters, sections and rule history.
