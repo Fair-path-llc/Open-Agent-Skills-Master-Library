@@ -1,10 +1,13 @@
 # North Carolina Session Laws & Legal History
 
 ## Current enactments
-- Enacted legislation and session laws: https://www.ncleg.gov/EnactedLegislation/
+- Session Laws archive (1777–present): https://www.ncleg.gov/Laws/SessionLaws
 - General Assembly bills and resolutions: https://www.ncleg.gov/Legislation
+- Legislative Library statutory-law and legislation guide: https://sites.ncleg.gov/library/statutory-law-and-legislation-nc/
 - Legislative Library research portal: https://sites.ncleg.gov/library/research-nc/
-- Historical statutes and session-law research: https://sites.ncleg.gov/library/research-nc/
+- Historical statutes and session-law research: https://sites.ncleg.gov/library/faq/
+
+The Legislative Library reports online access to session laws from 1959 to the present and digitized session laws from 1777 through 2015, along with historical statutory compilations and legislative journals. Local laws are published with biennium session laws; use the Library's local-law indexes for earlier research. For certified copies, follow the custodian directions in the General Assembly FAQ.
 
 ## Historical coverage to index
 - Colonial and early statehood legal records where digitized.
