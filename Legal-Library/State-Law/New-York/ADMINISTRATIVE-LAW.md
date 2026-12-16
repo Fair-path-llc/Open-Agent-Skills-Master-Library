@@ -2,8 +2,9 @@
 
 ## Primary sources and publication
 - NY Department of State, Division of Administrative Rules: https://dos.ny.gov/administration-rules
-- New York State Register information and archives: https://dos.ny.gov/administration-rules
-- NYCRR information: https://dos.ny.gov/administration-rules
+- New York State Register (Department of State): https://dos.ny.gov/state-register
+- Division of Administrative Rules and rulemaking guidance: https://dos.ny.gov/administration-rules
+- NYCRR access and publication information: https://dos.ny.gov/new-york-codes-rules-and-regulations
 - State Senate Open Legislation: https://www.nysenate.gov/legislation/laws
 - State Library legal resources: https://nysl.nysed.gov/reference/lawresources
 
